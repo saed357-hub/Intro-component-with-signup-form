@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Intro component with sign up form</title>
+
+  <!-- <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> -->
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+    <div class="left-side">
+      <h1> <span>Learn to code by</span> <span>watching others</span></h1>
+      <p>
+        <span>See how experienced developers solve problems in real-time.</span>
+        <span>
+          Watching scripted tutorials is great,
+          but understanding how
+        </span>
+        <span>developers think is invaluable.</span>
+      </p>
+    </div>
+    <div class="right-side">
+      <h3>Try it free 7 days <span> then $20/mo. thereafter</span></h3>
+
+      <form action="">
+        <input type="text" name="firstName" placeholder="  First Name" required />
+        <img class="error one" src="./images/icon-error.svg" alt="" />
+        <p class="error-message m1">First Name cannot be empty</p>
+        <input type="text" name="lastName" placeholder="  Last Name" required />
+        <img class="error two" src="./images/icon-error.svg" alt="" />
+        <p class="error-message m2">Last Name cannot be empty</p>
+        <input type="email" name="email" placeholder="  Email Address" required />
+        <img class="error three" src="./images/icon-error.svg" alt="" />
+        <p class="error-message m3">looks like this is not an email</p>
+        <input type="password" name="password" placeholder="  Password" required />
+        <img class="error four" src="./images/icon-error.svg" alt="" />
+        <p class="error-message m4">Password cannot be empty</p>
+        <input id="submit" type="submit" value="Claim your free trial" />
+        <div class="terms">
+          <span class="inner-terms">
+            By clicking the button, you are agreeing to our
+            <span>Terms and Services</span>
+          </span>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- <footer>
+    <p class="attribution">
+      Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </p>
+  </footer> -->
+</body>
+
+</html>

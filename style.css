@@ -1,0 +1,198 @@
+body {
+    background-image: url("./images/bg-intro-desktop.png");
+    background-color: hsl(0, 100%, 74%);
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 47px;
+}
+
+.container .left-side {
+    padding: 30px;
+}
+
+.container .left-side h1 {
+    color: white;
+    font-size: 50px;
+    font-weight: 900;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.container .left-side p {
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: rgba(239, 239, 239, 0.841);
+}
+
+.container .right-side h3 {
+    color: white;
+    padding: 15px 20px;
+    border-radius: 7px;
+    text-align: center;
+    border: 1px solid transparent;
+    background-color: hsl(248, 32%, 49%);
+    box-shadow: 0 8px 1px 0 hsl(0, 56%, 63%);
+
+    span {
+        font-weight: normal;
+        color: rgba(243, 243, 243, 0.733);
+    }
+}
+
+.container .right-side {
+    width: 475px;
+}
+
+.container .right-side form {
+    padding: 30px;
+    border-radius: 7px;
+    display: flex;
+    align-content: center;
+    flex-direction: column;
+    background-color: white;
+    border: 0.1px solid transparent;
+}
+
+.container .right-side input {
+    outline: none;
+    padding: 15px;
+    /* padding: 1.6vw; */
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.container .right-side input[type="submit"] {
+    width: 100%;
+    height: 10vh;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    text-transform: uppercase;
+    color: white;
+    background-color: hsl(154, 59%, 51%);
+}
+
+.container .right-side input[type="submit"]:hover {
+    color: hsl(0, 26%, 55%);
+    background-color: hsl(154, 93%, 72%);
+}
+
+.container .right-side .terms {
+    display: flex;
+    justify-content: center;
+}
+
+.container .right-side .terms span.inner-terms {
+    font-size: 13px;
+    /* display: flex;
+    flex-direction: column; */
+    color: rgba(153, 146, 146, 0.841);
+}
+
+.container .right-side .terms span.inner-terms span {
+    font-size: 13px;
+    font-weight: bold;
+    color: hsl(0, 100%, 74%);
+}
+
+@media (max-width:767px) {
+    .container {
+        padding: 80px 0;
+        text-align: center;
+        flex-direction: column;
+
+        .left-side {
+            padding: 15px;
+            margin-left: 7px;
+
+            h1 {
+                margin-left: 39px;
+                text-align: center;
+            }
+        }
+    }
+
+    .container .right-side {
+        width: 76%;
+    }
+
+    .container .right-side .terms span.inner-terms {
+        font-size: 12px;
+    }
+}
+
+@media (max-width:400px) {
+    .container .right-side {
+        width: 98%;
+    }
+
+}
+
+@media (max-width:312px) {
+    .container .right-side {
+        width: 99%;
+
+    }
+
+    .container .right-side input[type="submit"] {
+        padding: 8px;
+        font-size: 13px;
+    }
+
+}
+
+/*               Active / Error Validation         */
+
+.container .error {
+    top: 25%;
+    right: 20%;
+    position: absolute;
+    display: none;
+}
+
+.container .error.two {
+    top: 268px;
+}
+
+.container .error.three {
+    top: 355px;
+}
+
+.container .error.four {
+    top: 442px;
+}
+
+.container .error-message {
+    display: none;
+    text-align: end;
+    margin: -15px 0 15px;
+    color: hsl(0, 87%, 60%);
+}
+
+.container .error.error-action {
+    display: inline;
+}
+
+.container .error-message.message-action {
+    display: block;
+}
+
+.container .input-action {
+    border-color: red;
+}
+
+.error-action {
+    display: "inline";
+    display: "block";
+    border-color: "red";
+}
